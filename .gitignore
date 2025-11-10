@@ -1,0 +1,5 @@
+**/Wallet/
+**/bin
+**/obj
+**/.vs
+**/appsettings.json
